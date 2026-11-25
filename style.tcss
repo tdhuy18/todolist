@@ -1,0 +1,46 @@
+# Screen {
+#     layout: grid;
+#     grid-size: 1 5;
+#     grid-columns: 100%;
+#     grid-rows: 20% 60% 20%;
+# }
+
+#main_title {
+    border: heavy #a277ff;
+    background: #0f0f0f;
+    text-align: center;
+    text-style: bold;
+    height: 3;
+    margin: 0 4;
+}
+
+#todo_list {
+    border: heavy #a277ff;
+    background: #0f0f0f;
+    text-align: center;
+    text-style: bold;
+    height: 1fr;
+    margin: 0 4;
+}
+
+#input_box {
+    border: heavy #a277ff;
+    background: #0f0f0f;
+    height: 3;
+    margin: 0 4;
+}
+
+.todo_undone {
+    border: solid #ffca85;
+    background: #0f0f0f;
+    height: 3;
+    margin: 0 1;
+}
+
+.todo_done {
+    text-style: strike;
+    border: solid #9dff65;
+    background: #0f0f0f;
+    height: 3;
+    margin: 0 1;
+}
